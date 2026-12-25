@@ -317,3 +317,11 @@ section.blk:not(.alt) .service-card{ background:#fff; }
   .timetable th,.timetable td{ padding:10px; font-size:14px; }
   .timetable .tt-item{ margin-right:12px; }
 }
+
+/* 写真の収まり調整（被写体が中途半端に切れないよう表示位置を調整） */
+.ph img[src="images/personal-frontsquat.jpg"]{ object-position:50% 60%; }
+.ph img[src="images/training-snatch.jpg"]{ object-position:50% 33%; }
+.ph img[src="images/training-skierg.jpg"]{ object-position:50% 38%; }
+.ph img[src="images/class-rowerg.jpg"]{ object-position:50% 32%; }
+.ph img[src="images/seitai-skeleton.jpg"]{ object-position:50% 30%; }
+.profile-flex .ph img{ object-position:50% 25%; }

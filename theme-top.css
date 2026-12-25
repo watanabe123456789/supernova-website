@@ -144,3 +144,23 @@
         margin-bottom: 30px;
     }
 }
+
+/* --- photo refresh (2026-12-25): hero readability + framing --- */
+.index-hero__image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, .55) 0%, rgba(0, 0, 0, .18) 45%, rgba(0, 0, 0, 0) 70%);
+}
+.index-recommend__content__row .img img {
+    object-position: 50% 40%;
+}
+.index-profile__img img {
+    object-position: 50% 30%;
+}
+.index-service__img img[src="images/personal-frontsquat.jpg"] {
+    object-position: 50% 60%;
+}
+.index-service__img img[src="images/training-snatch.jpg"] {
+    object-position: 50% 30%;
+}
