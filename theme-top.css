@@ -1,0 +1,146 @@
+/* Top page only: header nav fit for 10 items, store-emblem logo sizing,
+   and the added Service section built from the original theme's own
+   components (primary-heading / container, Benefits-style white cards,
+   Blog-style image frames, Voice-style chips, Profile license-style note box).
+   Everything else on the top page is styled by the original theme.min.css. */
+
+/* --- header nav: fit 10 items in the original inline nav (>=1101px) --- */
+@media screen and (min-width: 1101px) {
+    .line-btn {
+        font-size: 1rem;
+        margin-left: 1rem;
+    }
+    .line-btn span {
+        font-size: .85rem;
+    }
+    .site-header__nav-list {
+        gap: 10px;
+    }
+    .site-header__nav-list a span:nth-child(1) {
+        font-size: 14px;
+        white-space: nowrap;
+    }
+    .site-header__nav-list a span:nth-child(2) {
+        font-size: 11px;
+        white-space: nowrap;
+    }
+}
+
+/* --- logo: the store emblem is square, so size it by height --- */
+.site-header__logo,
+.site-header.scroll .site-header__logo {
+    width: auto;
+}
+.site-header__logo img {
+    height: 54px;
+    width: auto;
+}
+@media screen and (max-width: 768px) {
+    .site-header__logo img {
+        height: 44px;
+    }
+}
+.site-footer__logo {
+    width: 150px;
+}
+.site-footer__logo img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Service section (theme components) --- */
+.index-service .container {
+    padding: 80px 0;
+}
+.index-service__lead {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.index-service__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.index-service__item {
+    background-color: var(--white);
+    box-shadow: 0 0 20px rgba(0, 0, 0, .1);
+    transition: .4s;
+}
+.index-service__item:hover {
+    transform: translateY(-10px);
+}
+.index-service__item a {
+    display: block;
+    color: var(--font-color);
+    text-decoration: none;
+}
+.index-service__img {
+    height: 200px;
+    overflow: hidden;
+}
+.index-service__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.index-service__text {
+    padding: 20px 15px 25px;
+    text-align: center;
+}
+.index-service__tag {
+    display: inline-block;
+    font-size: 14px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: .2rem 1rem;
+    border-radius: 60px;
+    margin-bottom: 1rem;
+}
+.index-service__text h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+.index-service__text p:last-child {
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: left;
+    margin-bottom: 0;
+}
+.index-service__note {
+    margin-top: 60px;
+    border: 1px solid var(--font-color);
+    padding: 1.5rem 1rem 1rem;
+    position: relative;
+    text-align: left;
+}
+.index-service__note h4 {
+    position: absolute;
+    left: 20px;
+    top: -19px;
+    background-color: var(--white);
+    padding: 0 1rem;
+    font-size: 1rem;
+}
+.index-service__note p {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 0;
+}
+@media screen and (max-width: 768px) {
+    .index-service .container {
+        padding: 50px 0;
+    }
+    .index-service__list {
+        grid-template-columns: 1fr;
+    }
+    .index-service__lead {
+        text-align: left;
+        margin-bottom: 30px;
+    }
+}
