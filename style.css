@@ -31,6 +31,8 @@ ul{ list-style:none; }
   padding:12px; min-height:180px;
 }
 .ph.dark{ background:linear-gradient(135deg,#3a3a3a,#262626); color:#aaa; }
+.ph:has(img){ padding:0; overflow:hidden; position:relative; }
+.ph img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
 
 /* ---------- ヘッダー ---------- */
 .site-header{ position:sticky; top:0; z-index:100; background:#fff; border-bottom:1px solid var(--line); }
